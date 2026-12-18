@@ -7,6 +7,12 @@ site:
   phone: (864) 498-3659
   phoneHref: tel:+18644983659
   email: tcox@bluebridgedevsc.com
+  # Office address: shown in the footer and used in the business structured data.
+  address:
+    street: 201 Riverplace
+    city: Greenville
+    state: SC
+    postalCode: '29601'
   logoAlt: Blue Bridge Development
   # Nav targets mirror the current single-page site; update as new pages are added.
   nav:

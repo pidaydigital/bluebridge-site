@@ -6,6 +6,7 @@ export interface SiteSettings {
   phone: string;
   email: string;
   region: string;
+  address: { street: string; city: string; state: string; postalCode: string };
 }
 
 export function organizationSchema(settings: SiteSettings, siteUrl: URL, logoUrl: string) {
@@ -19,6 +20,14 @@ export function organizationSchema(settings: SiteSettings, siteUrl: URL, logoUrl
     description: settings.description,
     telephone: settings.phone,
     email: settings.email,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: settings.address.street,
+      addressLocality: settings.address.city,
+      addressRegion: settings.address.state,
+      postalCode: settings.address.postalCode,
+      addressCountry: 'US',
+    },
     areaServed: { '@type': 'State', name: settings.region },
   };
 }

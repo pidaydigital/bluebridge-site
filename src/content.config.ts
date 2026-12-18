@@ -212,6 +212,7 @@ const settings = defineCollection({
     phone: z.string(),
     phoneHref: z.string(),
     email: z.email(),
+    address: z.object({ street: z.string(), city: z.string(), state: z.string(), postalCode: z.string() }),
     logoAlt: z.string(),
     nav: z.array(link),
     headerCta: link,

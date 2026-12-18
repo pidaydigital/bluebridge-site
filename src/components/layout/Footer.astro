@@ -36,7 +36,12 @@ const year = new Date().getFullYear();
       <ul class="mt-5 space-y-3 text-small" role="list">
         <li><a href={site.phoneHref} class="hover:text-white">{site.phone}</a></li>
         <li><a href={`mailto:${site.email}`} class="break-all hover:text-white">{site.email}</a></li>
-        <li>{site.region}</li>
+        <li>
+          <address class="not-italic">
+            {site.address.street}<br />
+            {site.address.city}, {site.address.state} {site.address.postalCode}
+          </address>
+        </li>
       </ul>
     </div>
   </div>
