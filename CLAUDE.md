@@ -29,8 +29,9 @@ Astro 7 + TypeScript (strict) + Tailwind CSS 4, deployed to Vercel via `@astrojs
 
 ## Design system
 
-- Tokens live in `src/styles/global.css` (`@theme`). Brand: navy `navy-700` #2b3990 (logo), action blue
-  `blue-600` #0f45b6, neutral `steel-*` (logo grey #6d6e71), sparing `accent-400`.
+- Tokens live in `src/styles/global.css` (`@theme`). Palette 3, navy and brass: navy `navy-700` #2b3990 (logo),
+  action navy `blue-600` #2b3990, warm neutral `steel-*` (logo grey #6d6e71), brass `accent-400` #dcab4f for the main
+  button on navy, eyebrows and stat rules on navy, and `accent-100` #f8f1e2 behind brand badges.
 - Fonts are self-hosted (fontsource, OFL): Albert Sans for both headings (`font-display`, at 700) and body (`font-sans`).
   Never load fonts from Google or other CDNs.
 - Type scale: `text-display`, `text-h1`–`text-h4`, `text-lead`, `text-body`, `text-small`, `eyebrow`, `text-stat`.

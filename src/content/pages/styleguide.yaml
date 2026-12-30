@@ -155,7 +155,7 @@ samples:
       note: Logo navy, headings
     - name: Blue 600
       token: blue-600
-      note: Primary action
+      note: Action navy, buttons and links
     - name: Blue 50
       token: blue-50
       note: Tinted backgrounds
@@ -167,10 +167,13 @@ samples:
       note: Muted body text
     - name: Steel 50
       token: steel-50
-      note: Alternate surface
+      note: Warm alternate surface
     - name: Accent 400
       token: accent-400
-      note: Sparing highlight on navy
+      note: Brass, main button on navy, eyebrows, stat rules
+    - name: Accent 100
+      token: accent-100
+      note: Brand badge background
   type:
     - token: display
       note: Albert Sans Bold · hero headlines

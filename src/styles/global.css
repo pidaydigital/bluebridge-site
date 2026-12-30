@@ -4,7 +4,7 @@
  * Brand values taken from the current site (bluebridgedevsc.com):
  *   - Logo navy  #2b3990  → navy-700
  *   - Logo grey  #6d6e71  → steel-500
- *   - CTA blue   #0f45b6  → blue-600
+ *   - Palette 3 (navy and brass): action navy blue-600 #2b3990, brass accent-400 #dcab4f
  *   - Headings and body: Albert Sans (self-hosted, OFL); headings at 700
  */
 @import "tailwindcss";
@@ -36,37 +36,38 @@
   --color-navy-600: #34429c;
   --color-navy-700: #2b3990; /* logo */
   --color-navy-800: #222d75;
-  --color-navy-900: #1a2366;
-  --color-navy-950: #0e1433;
+  --color-navy-900: #1c2452;
+  --color-navy-950: #10152f;
 
-  /* Blue: action colour for links, buttons and focus. */
-  --color-blue-50: #eef4ff;
-  --color-blue-100: #dbe6fe;
-  --color-blue-200: #bed2fd;
-  --color-blue-300: #91b3fa;
-  --color-blue-400: #5d8af2;
-  --color-blue-500: #3466e0;
-  --color-blue-600: #0f45b6; /* CTA */
-  --color-blue-700: #0d3a99;
-  --color-blue-800: #0f327b;
-  --color-blue-900: #122c63;
+  /* Blue: action colour for links, buttons and focus (navy-based in palette 3). */
+  --color-blue-50: #f0f2fa;
+  --color-blue-100: #dfe3f4;
+  --color-blue-200: #c3cae9;
+  --color-blue-300: #99a4d8;
+  --color-blue-400: #6a78c2;
+  --color-blue-500: #4655ab;
+  --color-blue-600: #2b3990; /* action navy */
+  --color-blue-700: #222d75;
+  --color-blue-800: #1c2452;
+  --color-blue-900: #161c42;
 
-  /* Steel: neutral greys, built around the logo grey. */
-  --color-steel-50: #f7f7f8;
-  --color-steel-100: #eeeef0;
-  --color-steel-200: #dcdddf;
-  --color-steel-300: #bfc0c3;
-  --color-steel-400: #96979b;
+  /* Steel: warm neutrals; 500 and 900 keep the logo grey and ink. */
+  --color-steel-50: #faf8f3;
+  --color-steel-100: #f1eee7;
+  --color-steel-200: #e2ddd2;
+  --color-steel-300: #c5c0b6;
+  --color-steel-400: #98958e;
   --color-steel-500: #6d6e71; /* logo */
-  --color-steel-600: #57585b;
-  --color-steel-700: #46474a;
-  --color-steel-800: #2f3033;
+  --color-steel-600: #55534e;
+  --color-steel-700: #45433f;
+  --color-steel-800: #2f2e2b;
   --color-steel-900: #1d1e20;
 
-  /* Accent: muted teal, used sparingly (renewables, highlights on navy). */
-  --color-accent-300: #a9d4d9;
-  --color-accent-400: #82c0c7;
-  --color-accent-500: #5aa5ae;
+  /* Accent: brass. Main button on navy, eyebrows and stat rules on navy, brand badges (100). */
+  --color-accent-100: #f8f1e2;
+  --color-accent-300: #e8c684;
+  --color-accent-400: #dcab4f;
+  --color-accent-500: #b98730;
 
   /* Semantic aliases */
   --color-ink: var(--color-steel-900);
@@ -118,8 +119,8 @@
   --radius-sm: 0.25rem;
   --radius-md: 0.375rem;
   --radius-lg: 0.5rem;
-  --shadow-card: 0 1px 2px rgb(14 20 51 / 0.06), 0 4px 16px -4px rgb(14 20 51 / 0.08);
-  --shadow-card-hover: 0 2px 4px rgb(14 20 51 / 0.08), 0 16px 32px -8px rgb(14 20 51 / 0.16);
+  --shadow-card: 0 1px 2px rgb(16 21 47 / 0.06), 0 4px 16px -4px rgb(16 21 47 / 0.08);
+  --shadow-card-hover: 0 2px 4px rgb(16 21 47 / 0.08), 0 16px 32px -8px rgb(16 21 47 / 0.16);
 }
 
 /* ---------- Layout utilities ---------- */
@@ -156,7 +157,7 @@
  * Browsers without support simply keep the border. */
 @keyframes header-shadow {
   to {
-    box-shadow: 0 4px 20px -6px rgb(14 20 51 / 0.18);
+    box-shadow: 0 4px 20px -6px rgb(16 21 47 / 0.18);
   }
 }
 @supports (animation-timeline: scroll()) {
