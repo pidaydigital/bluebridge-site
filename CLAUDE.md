@@ -31,7 +31,7 @@ Astro 7 + TypeScript (strict) + Tailwind CSS 4, deployed to Vercel via `@astrojs
 
 - Tokens live in `src/styles/global.css` (`@theme`). Brand: navy `navy-700` #2b3990 (logo), action blue
   `blue-600` #0f45b6, neutral `steel-*` (logo grey #6d6e71), sparing `accent-400`.
-- Fonts are self-hosted (fontsource, OFL): Sansation for headings (`font-display`), Open Sans for body (`font-sans`).
+- Fonts are self-hosted (fontsource, OFL): Albert Sans for both headings (`font-display`, at 700) and body (`font-sans`).
   Never load fonts from Google or other CDNs.
 - Type scale: `text-display`, `text-h1`–`text-h4`, `text-lead`, `text-body`, `text-small`, `eyebrow`, `text-stat`.
   Use these rather than arbitrary sizes. Layout helpers: `container-site`, `section`.

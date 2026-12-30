@@ -173,29 +173,29 @@ samples:
       note: Sparing highlight on navy
   type:
     - token: display
-      note: Sansation Bold · hero headlines
+      note: Albert Sans Bold · hero headlines
       sample: Building Southern communities
     - token: h1
-      note: Sansation Bold · page titles
+      note: Albert Sans Bold · page titles
       sample: Industrial development
     - token: h2
-      note: Sansation Bold · section headings
+      note: Albert Sans Bold · section headings
       sample: Development across three asset classes
     - token: h3
-      note: Sansation Bold · card and block titles
+      note: Albert Sans Bold · card and block titles
       sample: Workforce housing that fits
     - token: h4
-      note: Sansation Bold · small headings
+      note: Albert Sans Bold · small headings
       sample: Renewable energy partners
     - token: lead
-      note: Open Sans · intro paragraphs
+      note: Albert Sans · intro paragraphs
       sample: We work closely with local decision makers, capital partners and builders on the ground.
     - token: body
-      note: Open Sans · body copy
+      note: Albert Sans · body copy
       sample: Blue Bridge Development holds strongly to its three pillars of integrity, innovation and impact.
     - token: small
-      note: Open Sans · captions and meta
+      note: Albert Sans · captions and meta
       sample: Upstate, South Carolina · In development
     - token: eyebrow
-      note: Open Sans Bold · uppercase labels
+      note: Albert Sans Bold · uppercase labels
       sample: Real estate development
